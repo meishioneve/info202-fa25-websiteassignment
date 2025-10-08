@@ -1,0 +1,120 @@
+:root {
+  --bs-primary: #0071e3 !important;
+  --bs-secondary: #1d1d1f !important;
+  --bs-primary-rgb: 0, 113, 227 !important;
+  --bs-secondary-rgb: 29, 29, 31 !important;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI",
+    Roboto, sans-serif !important;
+  background-color: #ffffff !important;
+  color: #1d1d1f !important;
+}
+
+/* Navigation */
+#mainNav {
+  background: rgba(251, 251, 253, 0.95) !important;
+  backdrop-filter: saturate(180%) blur(20px) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(20px) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+}
+
+.navbar-brand {
+  color: #1d1d1f !important;
+  font-weight: 600 !important;
+}
+
+.nav-link {
+  color: #1d1d1f !important;
+  font-weight: 400 !important;
+  font-size: 12px !important;
+}
+
+.nav-link:hover {
+  color: #0071e3 !important;
+}
+
+/* Hero Section */
+.masthead {
+  background: linear-gradient(to bottom, #fbfbfd 0%, #f5f5f7 100%) !important;
+  text-align: center !important;
+}
+
+.masthead-heading {
+  font-size: 56px !important;
+  font-weight: 600 !important;
+  color: #1d1d1f !important;
+  letter-spacing: -0.005em !important;
+  text-align: center !important;
+}
+
+.masthead-subheading {
+  font-size: 21px !important;
+  font-weight: 400 !important;
+  color: #6e6e73 !important;
+  text-align: center !important;
+}
+
+/* Dividers */
+.divider-custom .divider-custom-line {
+  background: #d2d2d7 !important;
+  height: 1px !important;
+}
+
+.divider-custom .divider-custom-icon {
+  color: #d2d2d7 !important;
+}
+
+/* All paragraphs centered */
+section p,
+.text-center p,
+p {
+  color: #1d1d1f !important;
+  text-align: center !important;
+  font-size: 21px !important;
+  line-height: 1.47 !important;
+}
+
+/* Section backgrounds */
+section {
+  background: #ffffff !important;
+}
+
+section:nth-of-type(even) {
+  background: #f5f5f7 !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #0071e3 !important;
+  border: none !important;
+  border-radius: 980px !important;
+}
+
+.btn-primary:hover {
+  background-color: #0077ed !important;
+}
+
+/* Footer */
+.footer {
+  background-color: #f5f5f7 !important;
+  border-top: 1px solid #d2d2d7 !important;
+  color: #6e6e73 !important;
+}
+
+.copyright {
+  background-color: #f5f5f7 !important;
+  color: #86868b !important;
+}
+
+/* Add spacing between sections */
+section.text-center {
+  padding-top: 80px !important;
+  padding-bottom: 80px !important;
+}
+
+.masthead {
+  padding-bottom: 80px !important;
+  margin-bottom: 0 !important;
+}
